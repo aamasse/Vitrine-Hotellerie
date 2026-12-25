@@ -1,0 +1,14 @@
+# Dépôt PUBLIC : tout est interdit par défaut, seuls les fichiers listés ici peuvent être publiés.
+/*
+!/.gitignore
+!/README.md
+!/index.html
+!/style.css
+!/moteur.js
+!/page.js
+!/images/
+/images/*
+!/images/demonstration.png
+!/tests/
+/tests/*
+!/tests/moteur.test.js

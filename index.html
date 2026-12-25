@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Démonstration d’un assistant qui lit les demandes de mariage, de séminaire et de séjour, repère les points à vérifier et prépare une réponse à relire.">
+<title>Assistant commercial pour l’hôtellerie, démonstration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="tete">
+  <div class="large">
+    <h1>Un assistant qui prépare vos réponses aux demandes de mariage, de séminaire et de séjour</h1>
+    <p>Il lit la demande, repère ce qui manque et propose un brouillon. Vous relisez, vous décidez, vous envoyez.</p>
+  </div>
+</header>
+
+<main class="large">
+  <p class="avis">Démonstration avec un établissement et des clients inventés. Le Domaine Exemple a 90 places en salle et 24 couchages.</p>
+
+  <div class="poste">
+    <section class="demande" aria-labelledby="t-demande">
+      <h2 id="t-demande">La demande</h2>
+      <div class="choix" role="group" aria-label="Choisir une demande" id="choix"></div>
+      <label for="message">Message reçu (modifiable)</label>
+      <textarea id="message" rows="9" spellcheck="false"></textarea>
+
+      <h3>Ce que l’assistant a compris</h3>
+      <dl id="faits"></dl>
+      <div id="alertes" aria-live="polite"></div>
+    </section>
+
+    <section class="reponse" aria-labelledby="t-reponse">
+      <div class="ligne">
+        <h2 id="t-reponse">Le brouillon</h2>
+        <span id="etat" class="etat" role="status"></span>
+      </div>
+      <label for="brouillon">Texte proposé (modifiable)</label>
+      <textarea id="brouillon" rows="17"></textarea>
+      <div class="actions">
+        <button id="valider" type="button">Valider ce texte</button>
+        <button id="envoye" type="button" class="second">J’ai envoyé ce mail</button>
+      </div>
+      <p id="aide" class="aide"></p>
+
+      <div id="suivi" hidden>
+        <h3>Le suivi</h3>
+        <ul id="relances"></ul>
+        <label class="case"><input type="checkbox" id="repondu"> Le client a répondu</label>
+      </div>
+    </section>
+  </div>
+
+  <section class="regles" aria-labelledby="t-regles">
+    <h2 id="t-regles">Les règles de l’assistant</h2>
+    <ul>
+      <li><strong>Aucun envoi automatique.</strong> Une personne valide chaque réponse. Modifier le texte annule la validation.</li>
+      <li><strong>Aucun prix ni aucune disponibilité inventés.</strong> Ce qui manque devient une question.</li>
+      <li><strong>Un calendrier consulté, jamais modifié.</strong> Une date occupée est signalée avant la réponse.</li>
+      <li><strong>Des relances qui s’arrêtent.</strong> Dès que le client répond, elles sont annulées.</li>
+    </ul>
+  </section>
+
+  <section class="regles" aria-labelledby="t-contact">
+    <h2 id="t-contact">Me contacter</h2>
+    <p>Vous dirigez un hôtel ou un lieu de réception ? Écrivez-moi : Adrien Amasse, <a href="mailto:amasse.adrien@gmail.com">amasse.adrien@gmail.com</a>.</p>
+  </section>
+</main>
+
+<footer class="large">
+  <p>Cette page fonctionne avec des règles simples, sans IA. Rien de ce que vous écrivez ne quitte votre navigateur.</p>
+</footer>
+
+<script src="moteur.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
