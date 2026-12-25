@@ -1,5 +1,7 @@
 # Un assistant commercial pour les hôtels et les lieux de réception
 
+**Français** · [English](README.en.md) · [Me contacter](#me-contacter)
+
 Il lit les demandes de mariage, de séminaire et de séjour, repère ce qui manque ou pose problème, et prépare une
 réponse. L'équipe relit, décide et envoie.
 
