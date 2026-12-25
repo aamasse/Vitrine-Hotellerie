@@ -1,0 +1,15 @@
+input { display: block; width: 100%; min-height: 44px; margin-top: 6px; padding: 8px 14px; border: 1px solid #b9c5bf; border-radius: 6px; background: #fff; color: var(--encre); font: inherit; font-size: 1.05rem; }
+input[aria-invalid="true"] { border-color: var(--alerte); }
+.montant { margin-top: 18px; font-size: clamp(1.7rem, 1.2rem + 1.8vw, 2.4rem); font-weight: 600; line-height: 1.15; color: var(--vert); font-variant-numeric: tabular-nums; }
+.legende { margin-top: 6px; font-size: 1.05rem; }
+#resultat dl { margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--trait); }
+#resultat .aide { margin-top: 18px; }
+.offre { margin-top: 44px; padding: 30px 28px 32px; border-radius: 10px; background: var(--ok-fond); }
+.offre p { margin-top: 10px; max-width: 44em; }
+.bouton { display: inline-flex; align-items: center; min-height: 44px; margin-top: 20px; padding: 8px 18px; border-radius: 6px; background: var(--vert); color: #fff; font-weight: 600; text-decoration: none; }
+.bouton:hover { background: var(--vert-fonce); }
+[hidden] { display: none !important; }
+@media (max-width: 480px) {
+  #resultat dl { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  #resultat dd + dt { margin-top: 10px; }
+  .offre { padding: 22px 16px 24px; } .bouton { width: 100%; justify-content: center; } }

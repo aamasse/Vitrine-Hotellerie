@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Cinq chiffres pour estimer le chiffre d’affaires en jeu quand une demande de mariage, de séminaire ou de séjour reste sans réponse.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Combien vous coûtent les demandes sans réponse ?">
+<meta property="og:description" content="Un calcul en cinq chiffres pour les hôtels et les lieux de réception.">
+<meta property="og:url" content="https://aamasse.github.io/Vitrine-Hotellerie/calculateur/">
+<meta property="og:image" content="https://aamasse.github.io/Vitrine-Hotellerie/images/calculateur.png">
+<meta name="twitter:card" content="summary_large_image">
+<title>Combien vous coûtent les demandes sans réponse ?</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="calculateur.css">
+</head>
+<body>
+<header class="tete">
+  <div class="large">
+    <h1>Combien vous coûtent les demandes sans réponse ?</h1>
+    <p>Pour les hôtels et les lieux de réception. Entrez cinq chiffres, l’estimation se met à jour aussitôt.</p>
+  </div>
+</header>
+
+<main class="large">
+  <p class="avis">Les chiffres affichés au départ sont un exemple. Remplacez-les par les vôtres.</p>
+
+  <div class="poste">
+    <section class="demande" aria-labelledby="t-chiffres">
+      <h2 id="t-chiffres">Vos chiffres</h2>
+      <label for="demandes">Demandes reçues par mois, en moyenne</label>
+      <input id="demandes" inputmode="numeric" autocomplete="off" value="40">
+      <label for="tardives">Dont restées sans réponse, ou répondues trop tard</label>
+      <input id="tardives" inputmode="numeric" autocomplete="off" value="6">
+      <label for="signees">Sur 10 demandes bien traitées, combien réservent ?</label>
+      <input id="signees" inputmode="decimal" autocomplete="off" value="2">
+      <label for="panier">Montant moyen d’une réservation, en euros</label>
+      <input id="panier" inputmode="decimal" autocomplete="off" value="3000">
+      <label for="minutes">Temps passé par réponse, en minutes</label>
+      <input id="minutes" inputmode="numeric" autocomplete="off" value="20">
+    </section>
+
+    <section aria-labelledby="t-estimation">
+      <h2 id="t-estimation">Votre estimation</h2>
+      <p class="alerte" id="erreur" role="alert" hidden></p>
+      <div id="resultat" aria-live="polite">
+        <p class="montant" id="montant"></p>
+        <p class="legende" id="legende"></p>
+        <dl>
+          <dt>Par mois</dt><dd id="detail-mois"></dd>
+          <dt>Temps de réponse par mois</dt><dd id="detail-temps"></dd>
+        </dl>
+        <p class="aide" id="formule"></p>
+        <p class="aide">C’est un ordre de grandeur, pas une promesse. Une partie de ces clients aurait choisi un autre lieu de toute façon.</p>
+      </div>
+    </section>
+  </div>
+
+  <section class="offre" aria-labelledby="t-offre">
+    <h2 id="t-offre">Testez sur trois de vos demandes</h2>
+    <p>Envoyez-moi trois demandes reçues, sans nom ni coordonnées. Je vous montre ce que l’assistant en comprend, ce qu’il signale et la réponse qu’il prépare. C’est gratuit, et je réponds sous 48 h.</p>
+    <a class="bouton" href="mailto:amasse.adrien@gmail.com?subject=Tester%20l%E2%80%99assistant%20sur%20trois%20demandes&amp;body=Bonjour%20Adrien%2C%0A%0AVoici%20trois%20demandes%20re%C3%A7ues%2C%20sans%20nom%20ni%20coordonn%C3%A9es%20%3A%0A%0A1.%20%0A%0A2.%20%0A%0A3.%20%0A%0AMon%20%C3%A9tablissement%20%3A%20">Envoyer trois demandes</a>
+    <p class="aide">Le bouton ouvre votre messagerie. Sinon, écrivez à Adrien Amasse : amasse.adrien@gmail.com</p>
+  </section>
+
+  <section class="regles" aria-labelledby="t-demo">
+    <h2 id="t-demo">Voir l’assistant d’abord</h2>
+    <p><a href="../">Ouvrir la démonstration</a>. L’établissement et les clients y sont inventés.</p>
+  </section>
+</main>
+
+<footer class="large">
+  <p>Le calcul se fait dans votre navigateur. Vos chiffres ne sont ni envoyés ni enregistrés.</p>
+</footer>
+
+<script src="calcul.js"></script>
+<script src="page.js"></script>
+</body>
+</html>
