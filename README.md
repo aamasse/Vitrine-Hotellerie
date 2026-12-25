@@ -46,6 +46,11 @@ flowchart LR
 
 Le message reçu est modifiable : collez-y une demande et regardez ce que l'assistant en comprend.
 
+## Estimer ce qui est en jeu
+
+[Combien vous coûtent les demandes sans réponse ?](https://aamasse.github.io/Vitrine-Hotellerie/calculateur/) Entrez cinq chiffres pour obtenir un ordre de grandeur.
+Vos chiffres restent dans votre navigateur.
+
 ## Ce qui est publié ici
 
 Cette démonstration fonctionne avec des règles simples, sans IA. Elle reprend les principes d'un outil conçu pour un

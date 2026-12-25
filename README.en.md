@@ -46,6 +46,11 @@ flowchart LR
 
 You can edit the incoming message: paste an enquiry **in French** and see what the assistant understands.
 
+## Estimate what's at stake
+
+[What do unanswered enquiries cost you?](https://aamasse.github.io/Vitrine-Hotellerie/calculateur/) Enter five numbers to get a rough estimate. The
+calculator is in French. Your numbers stay in your browser.
+
 ## What's published here
 
 This demo runs on simple rules, without AI. It follows the principles of a tool designed for a venue in France that
