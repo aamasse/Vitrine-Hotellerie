@@ -10,6 +10,14 @@
 !/images/
 /images/*
 !/images/demonstration.png
+!/images/calculateur.png
 !/tests/
 /tests/*
 !/tests/moteur.test.js
+!/tests/calcul.test.js
+!/calculateur/
+/calculateur/*
+!/calculateur/index.html
+!/calculateur/calcul.js
+!/calculateur/page.js
+!/calculateur/calculateur.css
