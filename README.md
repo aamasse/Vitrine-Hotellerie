@@ -3,6 +3,8 @@
 Il lit les demandes de mariage, de séminaire et de séjour, repère ce qui manque ou pose problème, et prépare une
 réponse. L'équipe relit, décide et envoie.
 
+**[Essayer la démonstration](https://aamasse.github.io/Vitrine-Hotellerie/)** : elle s'ouvre dans le navigateur, sans rien installer.
+
 ![Écran de démonstration : une demande de mariage, l'alerte de capacité et le brouillon de réponse](images/demonstration.png)
 
 L'établissement, les clients et les dates montrés ici sont inventés.
@@ -38,7 +40,7 @@ flowchart LR
 
 ## Essayer la démonstration
 
-Télécharger ce dossier, puis ouvrir `index.html` dans un navigateur. Il n'y a rien à installer et rien n'est envoyé.
+[Ouvrir la démonstration](https://aamasse.github.io/Vitrine-Hotellerie/). Il n'y a rien à installer, et rien de ce que vous écrivez n'est envoyé.
 
 Le message reçu est modifiable : collez-y une demande et regardez ce que l'assistant en comprend.
 
